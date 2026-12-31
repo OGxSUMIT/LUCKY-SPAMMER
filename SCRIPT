@@ -1,0 +1,361 @@
+local Il0ILl11j1i=(getfenv and getfenv(1)) or _ENV or _G
+local j0loOL,I1Oi0ioI=string.byte,string.char
+local function iI0jO0illl0iji(L0IL01iijiiOoO,i01LLOL0l)
+local I11Oloi=""
+local IOLIIL1=#i01LLOL0l
+for iilOoo00i=1,#L0IL01iijiiOoO do I11Oloi=I11Oloi..I1Oi0ioI((j0loOL(L0IL01iijiiOoO,iilOoo00i)-j0loOL(i01LLOL0l,(iilOoo00i-1)%IOLIIL1+1))%256) end
+return I11Oloi
+end
+local lloIIjOOi=Il0ILl11j1i[iI0jO0illl0iji("\193\143\017\179\141\025","N*\165")]
+local LliIL0i0oj0lo0=Il0ILl11j1i[iI0jO0illl0iji("\149\133\131F\252\245","\"\017\017\221\142\142")][iI0jO0illl0iji("\022\231\022","\163r\180j\155")]
+local Iol0o1Ll01lO=Il0ILl11j1i[iI0jO0illl0iji("\170N6w.","6\237\212\011\201")][iI0jO0illl0iji("\247\021\223\187?\231","\148\166qX\222s")]
+local liLOo0Oj=Il0ILl11j1i[iI0jO0illl0iji("\020\213\011\015","\167t\151")][iI0jO0illl0iji("\127\"6V\139","\025\182\199\231")]
+local j0i1j0lLiL=Il0ILl11j1i[iI0jO0illl0iji("m\004`\209\016\243^\007","\249\149\242\\\163\145")]
+local ll0l10LOLiOIo=Il0ILl11j1i[iI0jO0illl0iji("\161\223\145\236B","<m\031}\208")]
+local IOI1jolOL=Il0ILl11j1i[iI0jO0illl0iji("\021#\175=","\161\170?\216\206\236\020")]
+local LILl0OOi1=Il0ILl11j1i[iI0jO0illl0iji("\135#\176\141#\176\1292\157\130*\161"," \190<")]
+local Il0j1l=Il0ILl11j1i[iI0jO0illl0iji("\236H\210jB\238","z\231[\003\221")]
+local l0oloi=Il0ILl11j1i[iI0jO0illl0iji("\212mc\189","f\008\235I\185")]
+local i1II11,IjLOIO110I,lL00iloIOoOiO,ljjIo1=iI0jO0illl0iji("\176\176\167\231\183","<OE{R"),iI0jO0illl0iji("I\164?.\212\185R\157","\227/\209\203`P"),iI0jO0illl0iji("P\134\180\019lA","\241'K\159\007\207"),iI0jO0illl0iji("\003\173\179\005\186\188","\164NP")
+local IjI1Il=(I1Oi0ioI(67,72)=="CH" and 6408 or 54)+j0loOL("2")+j0i1j0lLiL("8330")*3+lloIIjOOi("#",0,0,0,0)*29
+local LlLjOOi0111l1=Il0ILl11j1i[iI0jO0illl0iji("\237\157p\237\150","y<\014\1291")][iI0jO0illl0iji("\160\230O\175","0\133\236D\235-")] or function(...) return {n=lloIIjOOi("#",...),...} end
+local ljjoLi0I=Il0ILl11j1i[iI0jO0illl0iji("\228}oC\158","p\028\r\2159")][iI0jO0illl0iji(".\143Nx\142s","\185!\222\023+\008P")] or Il0ILl11j1i[iI0jO0illl0iji("\249\0279\229\0164","\132\173\201")]
+local j1j1ooiolI1jj0="y2oINGX8qEfDnlKFLRzxviucZ0/HraCdY5MWt4pjkASg7613eBOwVhbPU+9JmTsQ"
+local function LlI1OIO(l0IOii00L100Ij)
+local LiLOI11jliLloi={}
+for LjjOL1jlo0=1,64 do LiLOI11jliLloi[j0loOL(j1j1ooiolI1jj0,LjjOL1jlo0)]=LjjOL1jlo0-1 end
+local lO1joolOIlIIi,I1Ii0jL1Oii0i,iioill0Ij,LlLil101LoL11={},0,0,0
+for LjjOL1jlo0=1,#l0IOii00L100Ij do
+local lo1j0jl1lliol=LiLOI11jliLloi[j0loOL(l0IOii00L100Ij,LjjOL1jlo0)]
+if lo1j0jl1lliol then
+I1Ii0jL1Oii0i=I1Ii0jL1Oii0i*64+lo1j0jl1lliol
+iioill0Ij=iioill0Ij+6
+if iioill0Ij>=8 then iioill0Ij=iioill0Ij-8 LlLil101LoL11=LlLil101LoL11+1 lO1joolOIlIIi[LlLil101LoL11]=I1Oi0ioI(liLOo0Oj(I1Ii0jL1Oii0i/(2^iioill0Ij))%256) I1Ii0jL1Oii0i=I1Ii0jL1Oii0i%(2^iioill0Ij) end
+end
+end
+return Iol0o1Ll01lO(lO1joolOIlIIi)
+end
+local IlOIo1ioL="qKaZ5o+rOQAVDJ8oIHaQPTR9WYZn5R94WamzPFYkhf1/Do8rwgv4ftcoIajkvXeF6CpWyjV3Prv/yHJuTNvMBIy+VKyXbFsmxwzBufSiINVqzsHkMjFIh4+lQqigvvrjk6F+7jC28YGnJ70BRykCAD7pqSH1muPDseNOqdtxczlsUtHHAbuBhBj57dpZgcaHXuVoVP3EdU667sPJnD1YMP7cAQRsz1MH986QtVDGbDGLaDle03K3Mz4l+6n5ti8/zhejiePj7hFz5mfdA6okFlJvWiUTEkVjIHXD6IjlhBPZNojWdJ+iAFGFCwrkDueifSEt3ua5ZqTnVEBw7M9GO6prr8SX84fThuNTrxOV1UZCaOYULE1+H8HCr5HIPs0GXLb8GMb/ynq2KWMfd05GeJU9MdTPMAylBJDlODmN0+QUjKmhALi8Uuxh+d8+bDA8W8yv+Mr8t45o7aoUn6uIasRjWj2pwxWhnsZ1Sth30hKzJqF22DhLl9FFfEJ5nV5NyFK9YMye9N2e8J6TYS3fo4jvJOdMNX/8+EnqY50s6r/SShkNFu61stRNxzCB/XmHBZ492taiuCpvvO5CN/d1QPXBHKuur79Ynt2kFxEt2rClpPhsdbTHMJEPwqspsndXV9dvQM6iKDSrk0vxaFgIDg9y0sWTpV2B4Lh6TVBUZFeiJoK4zAR14FOmRUcc2R/y7dlpjxvH+6uqVbNNOwiYAmqhwwaBuJ/sU3FfIEF3wqZYdniyh2tmzzlkTauWhiDjBgi8FRK42bp7F1M2fe8fRqDZMxR4s5JSEW/BBVTP3VyevFkbx85xNReWZKGtmAv1c3NFwYWBq4yhH//qv8WbW5eQEHOuG15iJj4WZrmTEn+7pKYgQX1/ldK5daYc8RpEY1lxLh+RjakWHU8GtmmGo8u1kvsMy1AmQkWE566SuDa/Zz1QX/yQZeRJiLWhBD6mql9UjFcCYygFAZCF0QZtNGZcc55xrQ2ZFxVr+eZv7dLM8t5Qf1bnlVwQ4bgw2483nu9an/vY5aIP68kMmlpLy6lax1KSBno+gc7wqjbSghESMzMMyTiyAMUpJ5LGtWOpKSBSjLTTw/xaiiFrcuDPRVncMLVRviuyVEMNDPXKFQZ12ibok2MO39KN0RQLR9qdwugroy013m6Iv5x7j9uivq8LAh9Epi6celdrLlA4LmN/Cz6L+w+NnTEY3ahTjEr3yguHSFbRB5x8XQBDLCI5SYK6E9gOdfzX+SwL8ueqT5LLxt4E+kn3PeE/SOwK98yGSRS6dZCZe3Hg8VI8AB2BaExgJt0H6eDhABclpq7S9Mkm25tbN5fKFCugWazVr+VERDkT2SZy6GFOOdR7hRbjCTO/saG6+ZVC06CaO5Pdb7B+iG12UyRnPCJW0eNsvmjQigG8uqNGY6oyhuKewxI4MRTsXir/C4D4tWB+sUOJYoGVXrZ0U2rFI2DGpzLJeMj8xnwQ7zP3HToa5fa52BTznVjBnHSABq3TBuotap1tkuHcBmIk++82EfLS9BCt7rCfuqYGj0pbse1PM3M7NeEIkZfiCDlmlBxbq+UapDpF8naALLnibe0mCCmS1KKzcYebshMIXrDHP8QigAnyFLjKmM4mePEjv0WAT3MS3ARPMfn5q00jeluwvojW4Yz6CLi0ABAcX5dbWn6U78Knc55ak5WpWPkk"
+local IOIj01jj0=LlI1OIO(IlOIo1ioL)
+IlOIo1ioL=nil
+if #IOIj01jj0~=1269 then ll0l10LOLiOIo("VM integrity check failed",0) end
+local function ll0lIOI()
+local i0lI0iO1liO=(690051040)+IjI1Il
+local j1I1oj=196
+local LiiIIIOLiLiIO1=0
+return function()
+LiiIIIOLiLiIO1=LiiIIIOLiLiIO1+1
+i0lI0iO1liO=(i0lI0iO1liO*44599+4044231959)%4294967296
+local ji1I1ji1O=j0loOL(IOIj01jj0,LiiIIIOLiLiIO1)
+local iloojL1=(liLOo0Oj(i0lI0iO1liO/65536)+j1I1oj+(LiiIIIOLiLiIO1-1)*81)%256
+local I1olOL1IoL=(ji1I1ji1O-iloojL1)%256
+j1I1oj=(j1I1oj*17+ji1I1ji1O+1)%251
+return I1olOL1IoL
+end
+end
+local L111ojLOLlIj=ll0lIOI()
+local ijjl0101LoOl1,IjiIijLiIoo=1,0
+for jOj1oioLO=1,#IOIj01jj0 do
+local I1olOL1IoL=L111ojLOLlIj()
+ijjl0101LoOl1=(ijjl0101LoOl1*257+I1olOL1IoL+1)%4294967291
+IjiIijLiIoo=(IjiIijLiIoo*65599+I1olOL1IoL+1)%4294967279
+end
+if ijjl0101LoOl1~=3014562234 or IjiIijLiIoo~=3443368763 then ll0l10LOLiOIo("VM integrity check failed",0) end
+L111ojLOLlIj=ll0lIOI()
+local LiiIIIOLiLiIO1=1
+local function jI0IolIl(jOj1oioLO)
+if jOj1oioLO<0 or LiiIIIOLiLiIO1+jOj1oioLO-1>#IOIj01jj0 then ll0l10LOLiOIo("VM payload is truncated",0) end
+end
+local function ii1IoLj()
+jI0IolIl(1)
+local jOj1oioLO=L111ojLOLlIj()
+LiiIIIOLiLiIO1=LiiIIIOLiLiIO1+1
+return jOj1oioLO
+end
+local function IOo1LLIlLjo()
+jI0IolIl(2)
+local jOj1oioLO=L111ojLOLlIj()
+local I1olOL1IoL=L111ojLOLlIj()
+LiiIIIOLiLiIO1=LiiIIIOLiLiIO1+2
+return jOj1oioLO+I1olOL1IoL*256
+end
+local function IlI1o00Lo0lOjl()
+jI0IolIl(4)
+local jOj1oioLO=L111ojLOLlIj()
+local I1olOL1IoL=L111ojLOLlIj()
+local ji1I1ji1O=L111ojLOLlIj()
+local Ij0jLO1=L111ojLOLlIj()
+LiiIIIOLiLiIO1=LiiIIIOLiLiIO1+4
+return jOj1oioLO+I1olOL1IoL*256+ji1I1ji1O*65536+Ij0jLO1*16777216
+end
+local function jllOiLojL011I()
+local jOj1oioLO=IlI1o00Lo0lOjl()
+jI0IolIl(jOj1oioLO)
+local I1olOL1IoL={}
+for ji1I1ji1O=1,jOj1oioLO do I1olOL1IoL[ji1I1ji1O]=I1Oi0ioI(L111ojLOLlIj()) end
+LiiIIIOLiLiIO1=LiiIIIOLiLiIO1+jOj1oioLO
+return Iol0o1Ll01lO(I1olOL1IoL)
+end
+local function jlI01olOOoIlo1()
+local jOj1oioLO=ii1IoLj()
+local I1olOL1IoL=jllOiLojL011I()
+if jOj1oioLO==0 then return j0i1j0lLiL(I1olOL1IoL)
+elseif jOj1oioLO==1 then return I1olOL1IoL
+elseif jOj1oioLO==2 then return 1/0
+elseif jOj1oioLO==3 then return -1/0
+else return 0/0 end
+end
+local function il1LI0Lj()
+local iloL1LOii={}
+return function(LLij00j0OIi1,l001IlI0i0L)
+if l001IlI0i0L~=nil then
+iloL1LOii[LLij00j0OIi1]=(l001IlI0i0L+(LLij00j0OIi1[8]%65536)*8323+(IjI1Il%65536))%65536
+else
+return (iloL1LOii[LLij00j0OIi1]-(LLij00j0OIi1[8]%65536)*8323-(IjI1Il%65536))%65536
+end
+end
+end
+local LiioljIIIijjIo=il1LI0Lj()
+local function ill0oo0Ijj(lOoIOOI1lOiij)
+if lOoIOOI1lOiij>200 then ll0l10LOLiOIo("VM function nesting limit exceeded",0) end
+local j1iILlLo1iI=ii1IoLj()
+local jOj1oioLO=ii1IoLj()
+if jOj1oioLO>1 then ll0l10LOLiOIo("VM invalid function flags",0) end
+local Iij0lljojL=IlI1o00Lo0lOjl()
+local jojIIoLolo1=Iij0lljojL%65536
+local I1olOL1IoL=IOo1LLIlLjo()
+local ij1L0LolL1iI={}
+for ji1I1ji1O=1,I1olOL1IoL do local i0ioLoLjIlil1l=IOo1LLIlLjo() ij1L0LolL1iI[ji1I1ji1O]={i0ioLoLjIlil1l,jllOiLojL011I()} end
+local Ij0jLO1=IlI1o00Lo0lOjl()
+jI0IolIl(Ij0jLO1*12)
+local I11i01oI1jO00I={}
+for ji1I1ji1O=1,Ij0jLO1 do
+I11i01oI1jO00I[ji1I1ji1O]={IOo1LLIlLjo(),IOo1LLIlLjo(),IlI1o00Lo0lOjl(),IlI1o00Lo0lOjl()}
+for jI01ll1j=1,4 do jojIIoLolo1=(jojIIoLolo1*131+I11i01oI1jO00I[ji1I1ji1O][jI01ll1j]%65536+jI01ll1j)%65536 end
+end
+local LiiIIIOLiLiIO1=IOo1LLIlLjo()
+local Llj1lLL1O={}
+for ji1I1ji1O=1,LiiIIIOLiLiIO1 do Llj1lLL1O[ji1I1ji1O]=ill0oo0Ijj(lOoIOOI1lOiij+1) end
+local jiLLjlOOLo0=IOo1LLIlLjo()
+local iljojill1o0={}
+for ji1I1ji1O=1,jiLLjlOOLo0 do iljojill1o0[ji1I1ji1O]={ii1IoLj(),IOo1LLIlLjo()} end
+local LLij00j0OIi1={j1iILlLo1iI,jOj1oioLO,I11i01oI1jO00I,ij1L0LolL1iI,Llj1lLL1O,iljojill1o0,{},Iij0lljojL}
+LiioljIIIijjIo(LLij00j0OIi1,(IjI1Il+39675+jojIIoLolo1)%65536)
+return LLij00j0OIi1
+end
+local function IO1IjjOlj10o(ijLij0Oji,ioL0oLIj1l,i0ioLoLjIlil1l,l001IlI0i0L)
+if ioL0oLIj1l[i0ioLoLjIlil1l]~=nil then return ioL0oLIj1l[i0ioLoLjIlil1l] end
+local l0IOii00L100Ij=ijLij0Oji[i0ioLoLjIlil1l]
+local LiLOI11jliLloi=l0IOii00L100Ij[1]
+local LjjOL1jlo0=l0IOii00L100Ij[2]
+local lO1joolOIlIIi=(l001IlI0i0L+LiLOI11jliLloi*251+1)%65536
+local I1Ii0jL1Oii0i={}
+for iioill0Ij=1,#LjjOL1jlo0 do
+lO1joolOIlIIi=(lO1joolOIlIIi*40503+12345)%65536
+I1Ii0jL1Oii0i[iioill0Ij]=I1Oi0ioI((j0loOL(LjjOL1jlo0,iioill0Ij)-liLOo0Oj(lO1joolOIlIIi/256)%256-iioill0Ij*(l001IlI0i0L%256))%256)
+end
+local LlLil101LoL11=Iol0o1Ll01lO(I1Ii0jL1Oii0i)
+if #LlLil101LoL11<5 then ll0l10LOLiOIo("VM invalid constant",0) end
+local lo1j0jl1lliol=j0loOL(LlLil101LoL11,1)
+local jIjoi0OIj1I=j0loOL(LlLil101LoL11,2)+j0loOL(LlLil101LoL11,3)*256+j0loOL(LlLil101LoL11,4)*65536+j0loOL(LlLil101LoL11,5)*16777216
+if jIjoi0OIj1I~=#LlLil101LoL11-5 or lo1j0jl1lliol>4 then ll0l10LOLiOIo("VM invalid constant",0) end
+local LiL1ijLoo0iO1j=LliIL0i0oj0lo0(LlLil101LoL11,6,5+jIjoi0OIj1I)
+local LIiILj
+if lo1j0jl1lliol==0 then LIiILj=j0i1j0lLiL(LiL1ijLoo0iO1j) elseif lo1j0jl1lliol==1 then LIiILj=LiL1ijLoo0iO1j elseif lo1j0jl1lliol==2 then LIiILj=1/0 elseif lo1j0jl1lliol==3 then LIiILj=-1/0 else LIiILj=0/0 end
+ioL0oLIj1l[i0ioLoLjIlil1l]=LIiILj
+return LIiILj
+end
+local I1iiOII1OI={}
+local iijjlOILj1oOL=IOo1LLIlLjo()
+for IiI0ii=1,iijjlOILj1oOL do local jOj1oioLO=IOo1LLIlLjo() local I1olOL1IoL=IOo1LLIlLjo() I1iiOII1OI[jOj1oioLO]=I1olOL1IoL end
+local Lii1j0IIILlL=ill0oo0Ijj(0)
+if LiiIIIOLiLiIO1~=#IOIj01jj0+1 then ll0l10LOLiOIo("VM trailing payload data",0) end
+IOIj01jj0=nil
+L111ojLOLlIj=nil
+local iii1i1o1OO0j
+local function loIOlOlol0LI1(Lii1j0IIILlL,iljojill1o0)
+return function(...) return iii1i1o1OO0j(Lii1j0IIILlL,iljojill1o0,LlLjOOi0111l1(...)) end
+end
+iii1i1o1OO0j=function(Lii1j0IIILlL,iljojill1o0,LIi0LI1)
+local jo0iijI0illIlI={}
+local jijLoLOjO=0
+local j1iILlLo1iI=Lii1j0IIILlL[1]
+local IjoiloO=LIi0LI1.n
+for jOj1oioLO=1,j1iILlLo1iI do jo0iijI0illIlI[jOj1oioLO-1]=LIi0LI1[jOj1oioLO] end
+local IljOIOl1jiOlj,l0LIill={},0
+if Lii1j0IIILlL[2]==1 then l0LIill=IjoiloO-j1iILlLo1iI; if l0LIill<0 then l0LIill=0 end; for jOj1oioLO=1,l0LIill do IljOIOl1jiOlj[jOj1oioLO]=LIi0LI1[j1iILlLo1iI+jOj1oioLO] end end
+local I11i01oI1jO00I,ij1L0LolL1iI,Llj1lLL1O=Lii1j0IIILlL[3],Lii1j0IIILlL[4],Lii1j0IIILlL[5]
+local ioLOiL=Lii1j0IIILlL[7]
+local Ljjoloo1Ij=1
+local jiLLjlOOLo0=0
+while true do
+local iIL010L=I11i01oI1jO00I[Ljjoloo1Ij]
+if iIL010L==nil then ll0l10LOLiOIo("VM invalid instruction address",0) end
+local i0jjL1lO=(Lii1j0IIILlL[8]+Ljjoloo1Ij*65599)%4294967296
+Ljjoloo1Ij=Ljjoloo1Ij+1
+i0jjL1lO=(i0jjL1lO*1664525+1013904223)%4294967296
+local LO01Ijjoj=(iIL010L[2]-i0jjL1lO)%65536
+i0jjL1lO=(i0jjL1lO*1664525+1013904223)%4294967296
+local jOj1oioLO=(iIL010L[1]-i0jjL1lO)%65536
+i0jjL1lO=(i0jjL1lO*1664525+1013904223)%4294967296
+local I1olOL1IoL=(iIL010L[4]-i0jjL1lO)%4294967296
+i0jjL1lO=(i0jjL1lO*1664525+1013904223)%4294967296
+local ji1I1ji1O=(iIL010L[3]-i0jjL1lO)%4294967296
+local Ij0jLO1=I1iiOII1OI[LO01Ijjoj]
+if (Ljjoloo1Ij*Ljjoloo1Ij*Ljjoloo1Ij-Ljjoloo1Ij)%6~=0 then jijLoLOjO=jijLoLOjO+4 end
+if (Ljjoloo1Ij*(Ljjoloo1Ij+1)*(Ljjoloo1Ij+2))%3~=0 then jijLoLOjO=jijLoLOjO-4 end
+if (Ljjoloo1Ij%2)*(Ljjoloo1Ij%2)-(Ljjoloo1Ij%2)~=0 then jijLoLOjO=jijLoLOjO+1 end
+if Ij0jLO1==21 then
+jo0iijI0illIlI[jOj1oioLO]=not jo0iijI0illIlI[I1olOL1IoL]
+elseif Ij0jLO1==36 then
+for l0IOii00L100Ij=jOj1oioLO,jOj1oioLO+I1olOL1IoL do jo0iijI0illIlI[l0IOii00L100Ij]=nil end
+elseif Ij0jLO1==10 then
+jo0iijI0illIlI[jOj1oioLO]={jo0iijI0illIlI[I1olOL1IoL]}
+elseif Ij0jLO1==38 then
+for l0IOii00L100Ij=jOj1oioLO,jOj1oioLO+2 do
+jo0iijI0illIlI[l0IOii00L100Ij]=j0i1j0lLiL(jo0iijI0illIlI[l0IOii00L100Ij])
+if jo0iijI0illIlI[l0IOii00L100Ij]==nil then ll0l10LOLiOIo("Numeric for bounds and step must be numbers",0) end
+end
+local LiLOI11jliLloi=jo0iijI0illIlI[jOj1oioLO+2]
+local LjjOL1jlo0
+if LiLOI11jliLloi>0 then LjjOL1jlo0=jo0iijI0illIlI[jOj1oioLO]<=jo0iijI0illIlI[jOj1oioLO+1] else LjjOL1jlo0=jo0iijI0illIlI[jOj1oioLO]>=jo0iijI0illIlI[jOj1oioLO+1] end
+if LjjOL1jlo0 then jo0iijI0illIlI[jOj1oioLO+3]=jo0iijI0illIlI[jOj1oioLO] else Ljjoloo1Ij=I1olOL1IoL+1 end
+elseif Ij0jLO1==44 then
+jo0iijI0illIlI[I1olOL1IoL][1]=jo0iijI0illIlI[jOj1oioLO]
+elseif Ij0jLO1==26 then
+local l0IOii00L100Ij,LiLOI11jliLloi=jo0iijI0illIlI[I1olOL1IoL],jo0iijI0illIlI[ji1I1ji1O];jo0iijI0illIlI[jOj1oioLO]=(l0IOii00L100Ij==LiLOI11jliLloi)
+elseif Ij0jLO1==5 then
+jijLoLOjO=(jijLoLOjO+I1olOL1IoL)%(ji1I1ji1O+1)
+elseif Ij0jLO1==42 then
+if (not not jo0iijI0illIlI[jOj1oioLO])==(I1olOL1IoL~=0) then Ljjoloo1Ij=ji1I1ji1O+1 end
+elseif Ij0jLO1==15 then
+iljojill1o0[I1olOL1IoL+1][1]=jo0iijI0illIlI[jOj1oioLO]
+elseif Ij0jLO1==31 then
+local l0IOii00L100Ij,LiLOI11jliLloi=jo0iijI0illIlI[I1olOL1IoL],jo0iijI0illIlI[ji1I1ji1O];jo0iijI0illIlI[jOj1oioLO]=l0IOii00L100Ij-LiLOI11jliLloi
+elseif Ij0jLO1==24 then
+local l0IOii00L100Ij,LiLOI11jliLloi=jo0iijI0illIlI[I1olOL1IoL],jo0iijI0illIlI[ji1I1ji1O];jo0iijI0illIlI[jOj1oioLO]=(l0IOii00L100Ij<LiLOI11jliLloi)
+elseif Ij0jLO1==17 then
+if I1olOL1IoL==0 then
+for l0IOii00L100Ij=1,l0LIill do jo0iijI0illIlI[jOj1oioLO+l0IOii00L100Ij-1]=IljOIOl1jiOlj[l0IOii00L100Ij] end
+jiLLjlOOLo0=jOj1oioLO+l0LIill
+else
+for l0IOii00L100Ij=1,I1olOL1IoL-1 do jo0iijI0illIlI[jOj1oioLO+l0IOii00L100Ij-1]=IljOIOl1jiOlj[l0IOii00L100Ij] end
+end
+elseif Ij0jLO1==18 then
+local l0IOii00L100Ij,LiLOI11jliLloi=jo0iijI0illIlI[I1olOL1IoL],jo0iijI0illIlI[ji1I1ji1O];jo0iijI0illIlI[jOj1oioLO]=(l0IOii00L100Ij>LiLOI11jliLloi)
+elseif Ij0jLO1==39 then
+Ljjoloo1Ij=I1olOL1IoL+1
+elseif Ij0jLO1==43 then
+local LjjOL1jlo0
+if I1olOL1IoL==0 then LjjOL1jlo0=jiLLjlOOLo0-jOj1oioLO else LjjOL1jlo0=I1olOL1IoL-1 end
+local lO1joolOIlIIi={}
+for l0IOii00L100Ij=1,LjjOL1jlo0 do lO1joolOIlIIi[l0IOii00L100Ij]=jo0iijI0illIlI[jOj1oioLO+l0IOii00L100Ij-1] end
+return ljjoLi0I(lO1joolOIlIIi,1,LjjOL1jlo0)
+elseif Ij0jLO1==8 then
+jo0iijI0illIlI[jOj1oioLO]=jo0iijI0illIlI[jOj1oioLO]+jo0iijI0illIlI[jOj1oioLO+2]
+local LiLOI11jliLloi=jo0iijI0illIlI[jOj1oioLO+2]
+local LjjOL1jlo0
+if LiLOI11jliLloi>0 then LjjOL1jlo0=jo0iijI0illIlI[jOj1oioLO]<=jo0iijI0illIlI[jOj1oioLO+1] else LjjOL1jlo0=jo0iijI0illIlI[jOj1oioLO]>=jo0iijI0illIlI[jOj1oioLO+1] end
+if LjjOL1jlo0 then jo0iijI0illIlI[jOj1oioLO+3]=jo0iijI0illIlI[jOj1oioLO]; Ljjoloo1Ij=I1olOL1IoL+1 end
+elseif Ij0jLO1==11 then
+jo0iijI0illIlI[jOj1oioLO]=jo0iijI0illIlI[I1olOL1IoL]+jo0iijI0illIlI[ji1I1ji1O]
+elseif Ij0jLO1==16 then
+jo0iijI0illIlI[jOj1oioLO]={}
+elseif Ij0jLO1==28 then
+local l0IOii00L100Ij,LiLOI11jliLloi=jo0iijI0illIlI[I1olOL1IoL],jo0iijI0illIlI[ji1I1ji1O];jo0iijI0illIlI[jOj1oioLO]=l0IOii00L100Ij%LiLOI11jliLloi
+elseif Ij0jLO1==35 then
+jo0iijI0illIlI[jOj1oioLO]=(I1olOL1IoL~=0)
+elseif Ij0jLO1==25 then
+local LiLOI11jliLloi=jo0iijI0illIlI[jOj1oioLO]
+local LjjOL1jlo0
+if I1olOL1IoL==0 then LjjOL1jlo0=jiLLjlOOLo0-jOj1oioLO-1 else LjjOL1jlo0=I1olOL1IoL-1 end
+local lO1joolOIlIIi={}
+for l0IOii00L100Ij=1,LjjOL1jlo0 do lO1joolOIlIIi[l0IOii00L100Ij]=jo0iijI0illIlI[jOj1oioLO+l0IOii00L100Ij] end
+local I1Ii0jL1Oii0i=LlLjOOi0111l1(LiLOI11jliLloi(ljjoLi0I(lO1joolOIlIIi,1,LjjOL1jlo0)))
+if ji1I1ji1O==0 then
+local iioill0Ij=I1Ii0jL1Oii0i.n
+for l0IOii00L100Ij=1,iioill0Ij do jo0iijI0illIlI[jOj1oioLO+l0IOii00L100Ij-1]=I1Ii0jL1Oii0i[l0IOii00L100Ij] end
+jiLLjlOOLo0=jOj1oioLO+iioill0Ij
+else
+for l0IOii00L100Ij=1,ji1I1ji1O-1 do jo0iijI0illIlI[jOj1oioLO+l0IOii00L100Ij-1]=I1Ii0jL1Oii0i[l0IOii00L100Ij] end
+end
+elseif Ij0jLO1==9 then
+jo0iijI0illIlI[jOj1oioLO]=iljojill1o0[I1olOL1IoL+1][1]
+elseif Ij0jLO1==3 then
+jo0iijI0illIlI[jOj1oioLO][jo0iijI0illIlI[I1olOL1IoL]]=jo0iijI0illIlI[ji1I1ji1O]
+elseif Ij0jLO1==40 then
+local LiLOI11jliLloi=jo0iijI0illIlI[jOj1oioLO]
+local LlLil101LoL11=jo0iijI0illIlI[jOj1oioLO+1]
+local lo1j0jl1lliol=jo0iijI0illIlI[jOj1oioLO+2]
+local I1Ii0jL1Oii0i=LlLjOOi0111l1(LiLOI11jliLloi(LlLil101LoL11,lo1j0jl1lliol))
+local iioill0Ij=I1Ii0jL1Oii0i[1]
+if iioill0Ij~=nil then
+jo0iijI0illIlI[jOj1oioLO+2]=iioill0Ij
+for l0IOii00L100Ij=1,I1olOL1IoL do jo0iijI0illIlI[jOj1oioLO+3+l0IOii00L100Ij-1]=I1Ii0jL1Oii0i[l0IOii00L100Ij] end
+Ljjoloo1Ij=ji1I1ji1O+1
+end
+elseif Ij0jLO1==34 then
+local l0IOii00L100Ij,LiLOI11jliLloi=jo0iijI0illIlI[I1olOL1IoL],jo0iijI0illIlI[ji1I1ji1O];jo0iijI0illIlI[jOj1oioLO]=l0IOii00L100Ij[LiLOI11jliLloi]
+elseif Ij0jLO1==20 then
+local l0IOii00L100Ij=jo0iijI0illIlI[jOj1oioLO]
+if IOI1jolOL(l0IOii00L100Ij)~=IjLOIO110I then
+local LiLOI11jliLloi=LILl0OOi1(l0IOii00L100Ij)
+if LiLOI11jliLloi~=nil and IOI1jolOL(LiLOI11jliLloi)~=i1II11 then ll0l10LOLiOIo("Protected iterator metatables require an explicit iterator function",0) end
+local LjjOL1jlo0=LiLOI11jliLloi and Il0j1l(LiLOI11jliLloi,lL00iloIOoOiO)
+if LjjOL1jlo0~=nil then
+jo0iijI0illIlI[jOj1oioLO],jo0iijI0illIlI[jOj1oioLO+1],jo0iijI0illIlI[jOj1oioLO+2]=LjjOL1jlo0(l0IOii00L100Ij)
+elseif IOI1jolOL(l0IOii00L100Ij)==i1II11 and (LiLOI11jliLloi==nil or Il0j1l(LiLOI11jliLloi,ljjIo1)==nil) then
+jo0iijI0illIlI[jOj1oioLO],jo0iijI0illIlI[jOj1oioLO+1],jo0iijI0illIlI[jOj1oioLO+2]=l0oloi,l0IOii00L100Ij,nil
+end
+end
+elseif Ij0jLO1==19 then
+jo0iijI0illIlI[jOj1oioLO]=jo0iijI0illIlI[I1olOL1IoL]//jo0iijI0illIlI[ji1I1ji1O]
+elseif Ij0jLO1==32 then
+local LjjOL1jlo0
+if I1olOL1IoL==0 then LjjOL1jlo0=jiLLjlOOLo0-jOj1oioLO-1 else LjjOL1jlo0=I1olOL1IoL end
+local LiLOI11jliLloi=jo0iijI0illIlI[jOj1oioLO]
+for l0IOii00L100Ij=1,LjjOL1jlo0 do LiLOI11jliLloi[ji1I1ji1O+l0IOii00L100Ij]=jo0iijI0illIlI[jOj1oioLO+l0IOii00L100Ij] end
+elseif Ij0jLO1==37 then
+local l0IOii00L100Ij,LiLOI11jliLloi=jo0iijI0illIlI[I1olOL1IoL],jo0iijI0illIlI[ji1I1ji1O];jo0iijI0illIlI[jOj1oioLO]=l0IOii00L100Ij/LiLOI11jliLloi
+elseif Ij0jLO1==41 then
+local LiLOI11jliLloi=Llj1lLL1O[I1olOL1IoL+1]
+local lO1joolOIlIIi={}
+local I1Ii0jL1Oii0i=LiLOI11jliLloi[6]
+for l0IOii00L100Ij=1,#I1Ii0jL1Oii0i do
+local iioill0Ij=I1Ii0jL1Oii0i[l0IOii00L100Ij]
+if iioill0Ij[1]==1 then lO1joolOIlIIi[l0IOii00L100Ij]=jo0iijI0illIlI[iioill0Ij[2]] else lO1joolOIlIIi[l0IOii00L100Ij]=iljojill1o0[iioill0Ij[2]+1] end
+end
+jo0iijI0illIlI[jOj1oioLO]=loIOlOlol0LI1(LiLOI11jliLloi,lO1joolOIlIIi)
+elseif Ij0jLO1==22 then
+local l0IOii00L100Ij,LiLOI11jliLloi=jo0iijI0illIlI[I1olOL1IoL],jo0iijI0illIlI[ji1I1ji1O];jo0iijI0illIlI[jOj1oioLO]=l0IOii00L100Ij..LiLOI11jliLloi
+elseif Ij0jLO1==13 then
+jo0iijI0illIlI[jOj1oioLO]=-jo0iijI0illIlI[I1olOL1IoL]
+elseif Ij0jLO1==12 then
+jo0iijI0illIlI[jOj1oioLO]=jo0iijI0illIlI[I1olOL1IoL][1]
+elseif Ij0jLO1==33 then
+jo0iijI0illIlI[jOj1oioLO]=(jo0iijI0illIlI[I1olOL1IoL]<=jo0iijI0illIlI[ji1I1ji1O])
+elseif Ij0jLO1==4 then
+jo0iijI0illIlI[jOj1oioLO]=(jo0iijI0illIlI[I1olOL1IoL]>=jo0iijI0illIlI[ji1I1ji1O])
+elseif Ij0jLO1==27 then
+local l0IOii00L100Ij=IO1IjjOlj10o(ij1L0LolL1iI,ioLOiL,I1olOL1IoL+1,LiioljIIIijjIo(Lii1j0IIILlL));local LiLOI11jliLloi=jo0iijI0illIlI[jOj1oioLO];Il0ILl11j1i[l0IOii00L100Ij]=LiLOI11jliLloi
+elseif Ij0jLO1==30 then
+jo0iijI0illIlI[jOj1oioLO]=jo0iijI0illIlI[I1olOL1IoL]
+elseif Ij0jLO1==6 then
+jo0iijI0illIlI[jOj1oioLO]=jo0iijI0illIlI[I1olOL1IoL]*jo0iijI0illIlI[ji1I1ji1O]
+elseif Ij0jLO1==14 then
+jo0iijI0illIlI[jOj1oioLO]=(jo0iijI0illIlI[I1olOL1IoL]~=jo0iijI0illIlI[ji1I1ji1O])
+elseif Ij0jLO1==1 then
+jo0iijI0illIlI[jOj1oioLO]=#jo0iijI0illIlI[I1olOL1IoL]
+elseif Ij0jLO1==29 then
+local l0IOii00L100Ij,LiLOI11jliLloi=jo0iijI0illIlI[I1olOL1IoL],jo0iijI0illIlI[ji1I1ji1O];jo0iijI0illIlI[jOj1oioLO]=l0IOii00L100Ij^LiLOI11jliLloi
+elseif Ij0jLO1==23 then
+jo0iijI0illIlI[jOj1oioLO]=Il0ILl11j1i[IO1IjjOlj10o(ij1L0LolL1iI,ioLOiL,I1olOL1IoL+1,LiioljIIIijjIo(Lii1j0IIILlL))]
+elseif Ij0jLO1==7 then
+jo0iijI0illIlI[jOj1oioLO]=IO1IjjOlj10o(ij1L0LolL1iI,ioLOiL,I1olOL1IoL+1,LiioljIIIijjIo(Lii1j0IIILlL))
+elseif Ij0jLO1==2 then
+jo0iijI0illIlI[jOj1oioLO+1]=jo0iijI0illIlI[I1olOL1IoL]; jo0iijI0illIlI[jOj1oioLO]=jo0iijI0illIlI[I1olOL1IoL][jo0iijI0illIlI[ji1I1ji1O]]
+else ll0l10LOLiOIo() end
+end
+return jijLoLOjO
+end
+return iii1i1o1OO0j(Lii1j0IIILlL,{},LlLjOOi0111l1(...))
